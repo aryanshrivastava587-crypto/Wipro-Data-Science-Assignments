@@ -1,0 +1,3 @@
+python is easy to learn
+exception handling is useful
+welcome to programming
